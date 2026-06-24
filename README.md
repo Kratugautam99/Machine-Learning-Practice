@@ -73,7 +73,7 @@ Machine-Learning-Practice/
 ├── 14_KNearestNeighbors.ipynb
 ├── 15_PrincipalComponentAnalysis.ipynb
 ├── 16_BaggingTechniques.ipynb
-└── README.md                             # Project overview
+└── README.md                             # This File
 ```
 
 ---
