@@ -15,7 +15,8 @@
 - [🗂️ Repository Structure](#-repository-structure)  
 - [🚀 Getting Started](#-getting-started)  
 - [⚙️ Usage](#-usage)  
-- [🤝 Contributing](#-contributing)  
+- [🤝 Contributing](#-contributing)
+- [©️ Certification](#-certi)  
 - [📜 License](#-license)  
 
 ---
@@ -139,6 +140,13 @@ We welcome improvements! To contribute:
    ```
 
 Please follow the [Code of Conduct](https://opensource.org/code-of-conduct).
+
+---
+
+## ©️ Certification
+
+![ML](https://github.com/Kratugautam99/Wisdom-Primary-Repo/blob/main/Certifications/Images/Machine_Learning_with_Python.jpg)
+
 
 ---
 ## 📜 License
